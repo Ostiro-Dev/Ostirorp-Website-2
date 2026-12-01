@@ -1,6 +1,6 @@
 # Boutique Ostiro RP
 
-Site statique de la boutique : https://boutique.ostiro-network.fr
+Site statique de la boutique : https://shop.ostiro-network.fr
 
 - Paiement et livraison en jeu : Tebex (API Headless).
 - Réglage : `js/config.js` → `tebexToken` (Tebex > Integrations > Headless API > Public Token).
