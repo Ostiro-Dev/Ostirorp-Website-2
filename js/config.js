@@ -9,7 +9,7 @@
  * currency : devise affichée en mode exemple.
  */
 window.OSTIRO_SHOP = {
-  tebexToken: "",
+  tebexToken: "15gl2-d0d15817fd45eb21039425cd6ea67bca0a91d075",
   siteUrl: "https://rp.ostiro-network.fr/",
   currency: "EUR"
 };
